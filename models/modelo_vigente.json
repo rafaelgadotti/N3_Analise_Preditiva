@@ -29,13 +29,13 @@
     "arquivo_modelo": "models/historico/modelo_c20261123T025339Z-gh3_random_forest.joblib"
   },
   "ultima_avaliacao": {
-    "cycle_id": "c20261123T130257Z-gh5",
+    "cycle_id": "c20261130T224408Z-gh6",
     "data_version": "v4-6e425ef4",
     "decisao": "mantido",
     "motivo": "melhoria de 0.0% < 2% exigidos (vigente 4.264 x desafiante 4.264)",
     "desafiante": "random_forest",
     "mae_desafiante": 4.2643662207813575,
-    "mae_vigente_reavaliado": 4.2643662207813575,
-    "run_id_desafiante": "11347732d165473bad32a570218a665c"
+    "mae_vigente_reavaliado": 4.264366220781359,
+    "run_id_desafiante": "838e5a9cc0a741cf9649c6c3837405c4"
   }
 }
