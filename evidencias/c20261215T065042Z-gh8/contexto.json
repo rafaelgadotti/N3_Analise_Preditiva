@@ -1,0 +1,80 @@
+{
+  "cycle_id": "c20261215T065042Z-gh8",
+  "data_version": "v4-6e425ef4",
+  "lote": null,
+  "n_treino": 653,
+  "gatilho": "schedule",
+  "etl": {
+    "linhas_recebidas": 0,
+    "linhas_aceitas": 0
+  },
+  "drift_resumo": null,
+  "drift_alerta": false,
+  "run_etl": "847415142c1c4f2993a6a5937af34d11",
+  "features_eleitas": [
+    "aglomerante_total",
+    "log_idade",
+    "relacao_agua_aglomerante",
+    "idade",
+    "relacao_agua_cimento"
+  ],
+  "criterio_votacao": ">= 2 votos",
+  "selecao_por_metodo": {
+    "selectkbest_f_regression": [
+      "aglomerante_total",
+      "cimento",
+      "log_idade",
+      "relacao_agua_aglomerante",
+      "relacao_agua_cimento"
+    ],
+    "importancia_random_forest": [
+      "aglomerante_total",
+      "idade",
+      "log_idade",
+      "relacao_agua_aglomerante",
+      "relacao_agua_cimento"
+    ],
+    "rfe_ridge": [
+      "aglomerante_total",
+      "agregado_graudo",
+      "agregado_miudo",
+      "idade",
+      "log_idade"
+    ]
+  },
+  "run_votacao": "b15c3d6436074fce84a8e9e2dea1d403",
+  "resultados": {
+    "A": {
+      "algoritmo": "ridge",
+      "run_id": "d6988f81b62c495aa597ee7cb0b78443",
+      "arquivo": "/home/runner/work/N3_Analise_Preditiva/N3_Analise_Preditiva/artifacts/ciclo_atual/candidato_A.joblib",
+      "cv_mae_media": 5.576303256475761,
+      "cv_mae_desvio": 0.40501181882850057,
+      "cv_rmse_media": 7.024109826615691,
+      "cv_r2_media": 0.8002650515124496,
+      "val_mae": 6.120105600004009,
+      "val_rmse": 7.88870999986903,
+      "val_r2": 0.7792289737166347
+    },
+    "B": {
+      "algoritmo": "random_forest",
+      "run_id": "ed59e91207904fbca9f231ff1bb23a33",
+      "arquivo": "/home/runner/work/N3_Analise_Preditiva/N3_Analise_Preditiva/artifacts/ciclo_atual/candidato_B.joblib",
+      "cv_mae_media": 4.007442011977226,
+      "cv_mae_desvio": 0.3115218055365148,
+      "cv_rmse_media": 5.3926226615562225,
+      "cv_r2_media": 0.881158843106377,
+      "val_mae": 4.2643662207813575,
+      "val_rmse": 6.118857429221867,
+      "val_r2": 0.8671777714697895
+    }
+  },
+  "baseline_val_mae": 13.623784976116344,
+  "decisao": "mantido",
+  "motivo": "melhoria de 0.0% < 2% exigidos (vigente 4.264 x desafiante 4.264)",
+  "teste": {
+    "mae": 4.671756400379912,
+    "rmse": 6.298891882188354,
+    "r2": 0.8670039265161056
+  }
+}

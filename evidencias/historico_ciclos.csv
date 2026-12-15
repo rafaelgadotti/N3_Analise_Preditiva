@@ -6,3 +6,4 @@ c20261123T090417Z-gh4,workflow_dispatch,lote_04.csv,v4-6e425ef4,653,aglomerante_
 c20261123T130257Z-gh5,schedule,-,v4-6e425ef4,653,aglomerante_total|log_idade|relacao_agua_aglomerante|idade|relacao_agua_cimento,6.1201,4.2644,random_forest,4.2644,mantido,random_forest@c20261123T090417Z-gh4,False
 c20261130T224408Z-gh6,schedule,-,v4-6e425ef4,653,aglomerante_total|log_idade|relacao_agua_aglomerante|idade|relacao_agua_cimento,6.1201,4.2644,random_forest,4.2644,mantido,random_forest@c20261123T090417Z-gh4,False
 c20261207T230246Z-gh7,schedule,-,v4-6e425ef4,653,aglomerante_total|log_idade|relacao_agua_aglomerante|idade|relacao_agua_cimento,6.1201,4.2644,random_forest,4.2644,mantido,random_forest@c20261123T090417Z-gh4,False
+c20261215T065042Z-gh8,schedule,-,v4-6e425ef4,653,aglomerante_total|log_idade|relacao_agua_aglomerante|idade|relacao_agua_cimento,6.1201,4.2644,random_forest,4.2644,mantido,random_forest@c20261123T090417Z-gh4,False
